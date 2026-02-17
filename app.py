@@ -1,13 +1,19 @@
-count = 0
+# for loop with list name
 
-# while count < 10:
-#    if count == 5:
-#       break
-#    print(count)
-#    count += 1
+# names = ["Alice", "Bob", "Charlie", "David"]
+# # for name in names:
+# #     print(name)
 
-while count < 10:
-   count += 1
-   if count % 2 != 0:
-      continue
-   print(count)
+# for name in names:
+#     if name == "Charlie":
+#         break
+#     print(name)
+
+
+# for loop with strings
+
+# word = "Hello"
+# for letter in word:
+#     print(letter)
+for letter in "Python":
+   print(letter.upper())
