@@ -1,19 +1,30 @@
-# for loop with list name
+# CHALLENGE: Shopping list formatter
 
-# names = ["Alice", "Bob", "Charlie", "David"]
-# # for name in names:
-# #     print(name)
+shopping_list = []
 
-# for name in names:
-#     if name == "Charlie":
-#         break
-#     print(name)
+# SECTION ONE - creating the shopping list
+while True:
+    
+  item = input("Enter an item (or 'q' to quit): ")
+  if item == 'q':
+    break
+  
+  # Challenge: ask user for price (int)
+  # handle any ValueError by printing a message, skipping a loop and asking for a new item
 
+  try:
+    price = int(input("Enter the price (£) of the item: "))
+  except ValueError as e:
+    print("Please enter a valid price (number).")
+    continue
 
-# for loop with strings
+  shopping_list.append((item, price))
 
-# word = "Hello"
-# for letter in word:
-#     print(letter)
-for letter in "Python":
-   print(letter.upper())
+# SECTION TWO - formatting the shopping list
+total = 0
+for item, price in shopping_list:
+  print(f"{item}-£{price}")
+  total += price
+print(f"Total price: £{total}")
+# Challenge: use a for loop to print each item and price on its own line
+# after all items have been output, also print out the total price
